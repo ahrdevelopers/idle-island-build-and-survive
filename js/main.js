@@ -1,0 +1,3 @@
+bundle.load("main.bundle", () => {
+
+})
